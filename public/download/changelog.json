@@ -1,16 +1,8 @@
 [
   {
     "date": "2026-11-04",
-    "version": "1.0.10",
-    "title": "Search finds your shows",
+    "title": "Cleaner search results",
     "sections": [
-      {
-        "heading": "Android app",
-        "items": [
-          "Search and the Explore charts now use Podcast Index through this website, so the app finds the same four million-plus shows the web player does.",
-          "Apple's directory is kept only as a backup, since it began refusing searches."
-        ]
-      },
       {
         "heading": "Website",
         "items": [
@@ -33,8 +25,16 @@
   },
   {
     "date": "2026-11-03",
-    "title": "Forgot your password?",
+    "version": "1.0.10",
+    "title": "Search finds your shows",
     "sections": [
+      {
+        "heading": "Android app",
+        "items": [
+          "Search and the Explore charts now use Podcast Index through this website, so the app finds the same four million-plus shows the web player does.",
+          "Apple's directory is kept only as a backup, since it began refusing searches."
+        ]
+      },
       {
         "heading": "Website",
         "items": [

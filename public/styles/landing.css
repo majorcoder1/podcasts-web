@@ -187,9 +187,11 @@ button { font: inherit; cursor: pointer; }
   overflow: hidden;
 }
 .shot-shelf img {
+  flex: 0 0 30%;
   width: 30%;
-  flex: none;
-  aspect-ratio: 1;
+  min-width: 30%;
+  height: auto;
+  aspect-ratio: 1 / 1;
   border-radius: 5px;
   object-fit: cover;
   background: var(--shot-line);
@@ -204,7 +206,8 @@ button { font: inherit; cursor: pointer; }
 .shot-row img {
   width: 34px;
   height: 34px;
-  flex: none;
+  flex: 0 0 34px;
+  object-fit: cover;
   border-radius: 4px;
   object-fit: cover;
   background: var(--shot-line);
@@ -251,7 +254,7 @@ button { font: inherit; cursor: pointer; }
 .shot-mini-bar { height: 2px; background: var(--shot-line); }
 .shot-mini-bar > span { display: block; height: 100%; background: var(--shot-accent); }
 .shot-mini-body { display: flex; align-items: center; gap: 7px; padding: 6px 10px; }
-.shot-mini-body img { width: 26px; height: 26px; border-radius: 3px; object-fit: cover; }
+.shot-mini-body img { flex: 0 0 26px; width: 26px; height: 26px; border-radius: 3px; object-fit: cover; }
 .shot-mini-text { flex: 1; min-width: 0; }
 .shot-mini-text strong {
   display: block;

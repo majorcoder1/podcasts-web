@@ -9,6 +9,7 @@ const submit = document.getElementById('submit');
 const tabSignIn = document.getElementById('tab-signin');
 const tabRegister = document.getElementById('tab-register');
 const inviteField = document.getElementById('invite-field');
+const forgotRow = document.getElementById('forgot-link').closest('.forgot');
 const passwordHint = document.getElementById('password-hint');
 const passwordInput = document.getElementById('password');
 const card = document.getElementById('account-card');
@@ -35,6 +36,7 @@ function setMode(next) {
   submit.textContent = registering ? 'Create account' : 'Sign in';
   passwordInput.autocomplete = registering ? 'new-password' : 'current-password';
   passwordHint.hidden = !registering;
+  forgotRow.hidden = registering;
   say('');
 
   // The invite field only appears when the server actually wants one.
@@ -278,6 +280,11 @@ async function releaseDate(iso) {
       version.className = 'update-version';
       version.textContent = entry.version;
       item.append(' ', version);
+    } else {
+      const label = document.createElement('span');
+      label.className = 'update-version';
+      label.textContent = 'Website';
+      item.append(' ', label);
     }
     item.addEventListener('click', () => {
       closeMenu(false);
